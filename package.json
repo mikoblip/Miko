@@ -1,0 +1,14 @@
+{
+  "name": "miko-cli-agent",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A confirmation-first CLI agent for local development workflows.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
